@@ -1,0 +1,6 @@
+{
+  "name": "MIS Nurul Huda Semparuk",
+  "description": "Platform digital literasi, numerasi, profil madrasah, serta portal orang tua dan PPDB untuk MIS Nurul Huda Semparuk, Seburing, Kabupaten Sambas, Kalimantan Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
